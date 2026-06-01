@@ -1,0 +1,18 @@
+# Node
+node_modules
+dist
+build
+.env
+
+# C# / .NET
+bin
+obj
+.vs
+*.user
+*.userosscache
+*.suo
+
+# Python
+.venv
+__pycache__
+*.pyc

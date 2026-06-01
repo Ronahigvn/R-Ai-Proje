@@ -1,0 +1,58 @@
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.scanline-effect {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    transparent 50%,
+    rgba(6, 182, 212, 0.03) 50%
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 9999; 
+}
+
+.scanline-moving {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(6, 182, 212, 0.1),
+    transparent
+  );
+  opacity: 0.2;
+  pointer-events: none;
+  animation: scanline 8s linear infinite;
+  z-index: 10000;
+}
+/* Kılıç Savurma Patlaması */
+@keyframes slashEffect {
+    0% { transform: scaleX(0) rotate(45deg); opacity: 0; }
+    50% { transform: scaleX(1.5) rotate(45deg); opacity: 1; filter: brightness(2); }
+    100% { transform: scaleX(3) rotate(45deg); opacity: 0; }
+}
+.animate-slash {
+    animation: slashEffect 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hasar Alınca Ekran Titremesi */
+@keyframes shake {
+    0%, 100% { transform: translate(0, 0); }
+    10%, 30%, 50%, 70%, 90% { transform: translate(-5px, 0); }
+    20%, 40%, 60%, 80% { transform: translate(5px, 0); }
+}
+.animate-shake {
+    animation: shake 0.4s ease-in-out;
+    background-color: rgba(255, 0, 0, 0.05) !important;
+}

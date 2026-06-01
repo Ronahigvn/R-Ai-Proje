@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+  background-color: transparent !important;
+}
+
+
+::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(155, 155, 155, 0.2) !important;
+  border-radius: 20px !important;
+  
+  border: 3px solid transparent !important;
+  background-clip: content-box !important;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(155, 155, 155, 0.4) !important;
+}
+
+
+
+.custom-scrollbar-cyan::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(6, 182, 212, 0.5) !important;
+}
+
+
+.custom-scrollbar-purple::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(168, 85, 247, 0.5) !important;
+}
+
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(155, 155, 155, 0.2) transparent;
+}
+html, body {
+  background-color: #020617 !important; 
+  margin: 0;
+  padding: 0;
+  scrollbar-gutter: stable; 
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+.animate-shake { animation: shake 0.2s ease-in-out 0s 2; }

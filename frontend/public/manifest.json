@@ -1,0 +1,20 @@
+{
+  "short_name": "RCODE",
+  "name": "RCODE: C# Adventure Engine",
+  "icons": [
+    {
+      "src": "r_code.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "rcode-logo.png",
+      "type": "image/png",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}

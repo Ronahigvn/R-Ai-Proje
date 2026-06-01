@@ -1,0 +1,6 @@
+@AnalyzerApi_HostAddress = http://localhost:5141
+
+GET {{AnalyzerApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
